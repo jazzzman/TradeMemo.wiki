@@ -1,5 +1,3 @@
-Welcome to the TradeMemo wiki!
-
 # Подготовка к работе.
 
 1. Установить Python
