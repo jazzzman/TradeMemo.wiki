@@ -10,21 +10,6 @@
 
 ![overview](https://user-images.githubusercontent.com/11457013/234562708-99a117e2-ec89-440a-92ca-870d7e5e0eaf.gif)
 
-# Подготовка к работе.
-
-1. Установить Python
-
-![python_install](https://user-images.githubusercontent.com/11457013/232139644-05375dd8-4706-47cc-9630-901e76f7dbcd.gif)
-
-2. Проверить установку 
-
-![verify](https://user-images.githubusercontent.com/11457013/233628521-e24e2ebf-e356-4bc0-a1e9-096e3f59a7da.gif)
-
-
-2. Скачать проект и запустить установочный файл проекта
-
-![install](https://user-images.githubusercontent.com/11457013/232139978-4488237d-2fd7-455b-b634-b9504ef33d57.gif)
-
 
 # Запуск проекта
 
