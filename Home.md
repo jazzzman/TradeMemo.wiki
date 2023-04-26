@@ -1,3 +1,8 @@
+# Обзор
+
+
+![overview](https://user-images.githubusercontent.com/11457013/234562708-99a117e2-ec89-440a-92ca-870d7e5e0eaf.gif)
+
 # Подготовка к работе.
 
 1. Установить Python
